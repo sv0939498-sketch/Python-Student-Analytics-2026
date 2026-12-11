@@ -1,0 +1,31 @@
+STUDENT PERFORMANCE DATA ANALYSIS – WEEK 1
+
+Objective: Analyze sample student marks using Python, NumPy, Pandas and Matplotlib.
+
+Number of student records: 10
+Overall average across available subject marks: 80.18
+Highest student average: Nila (94.67)
+Lowest student average: Rahul (60.33)
+
+Missing values:
+- Maths: 1
+- Science: 1
+- English: 0
+
+Grade distribution:
+- A: 2
+- B: 4
+- C: 2
+- D: 2
+
+Subject averages:
+- Maths: 79.44
+- Science: 80.56
+- English: 80.50
+
+Insights:
+- Student averages were calculated using available subject marks; missing marks were not treated as zero.
+- Subject averages help compare performance across Maths, Science and English.
+- The grade and pass thresholds are assumptions defined for this sample project, not official institutional rules.
+
+Conclusion: The analysis demonstrates CSV loading, missing-value inspection, average and grade calculation, summary statistics, and charts.

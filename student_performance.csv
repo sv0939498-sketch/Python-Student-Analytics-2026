@@ -1,0 +1,11 @@
+Student_ID,Name,Maths,Science,English
+101,Arun,85.0,90.0,78
+102,Divya,92.0,89.0,94
+103,Karthik,67.0,72.0,70
+104,Meena,78.0,84.0,80
+105,Rahul,56.0,60.0,65
+106,Priya,88.0,91.0,86
+107,Santhosh,73.0,75.0,79
+108,Nila,95.0,96.0,93
+109,Vijay,,68.0,72
+110,Anu,81.0,,88
